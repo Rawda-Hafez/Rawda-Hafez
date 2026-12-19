@@ -2,17 +2,14 @@
 
 <div align="center">
 
-<!-- Animated Wave Header -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:B39DDB,100:F8BBD0&height=230&section=header&text=Rawda%20Hafez&fontSize=56&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20.NET%20Backend%20%26%20AI%20Developer&descAlignY=58&descSize=17" width="100%" />
 
 <h1>Hi there 👋 I'm Rawda Hafez</h1>
 
-<!-- Dynamic Typing Banner -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=B39DDB&center=true&vCenter=true&width=720&lines=Computer+Science+Student+%40+ECU+%F0%9F%8E%93;C%23+%26+ASP.NET+Core+Backend+Developer+%F0%9F%92%BB;SQL+Server+%26+Database+Design+Enthusiast+%F0%9F%97%84%EF%B8%8F;AI+%26+Computer+Vision+Explorer+%F0%9F%A4%96;Turning+Ideas+Into+Real-World+Solutions+%F0%9F%9A%80" alt="Typing SVG" />
 
 <br/>
 
-<!-- Profile Badges -->
 <p>
   <img src="https://komarev.com/ghpvc/?username=Rawda-Hafez&label=PROFILE+VIEWS&color=B39DDB&style=for-the-badge" alt="Profile Views" />
   <a href="https://github.com/Rawda-Hafez?tab=followers">
@@ -26,7 +23,6 @@
   </a>
 </p>
 
-<!-- Quick Navigation -->
 <p>
   <sub>
     <a href="#-about-me">🧠 About</a> &nbsp;·&nbsp;
@@ -162,36 +158,12 @@ public sealed class RawdaHafez
 
 <div align="center">
 
-<!-- Adaptive Dark/Light GitHub Stats -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-seven-ecru-80.vercel.app/api?username=Rawda-Hafez&show_icons=true&hide_border=true&bg_color=0d1117&title_color=F8BBD0&icon_color=B39DDB&text_color=e6edf3" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-seven-ecru-80.vercel.app/api?username=Rawda-Hafez&show_icons=true&hide_border=true&bg_color=ffffff&title_color=7C3AED&icon_color=9333EA&text_color=1f2328" />
-  <img height="175" alt="Rawda's GitHub Stats" src="https://github-readme-stats-seven-ecru-80.vercel.app/api?username=Rawda-Hafez&show_icons=true&hide_border=true&bg_color=0d1117&title_color=F8BBD0&icon_color=B39DDB&text_color=e6edf3" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-seven-ecru-80.vercel.app/api/top-langs/?username=Rawda-Hafez&layout=compact&hide_border=true&bg_color=0d1117&title_color=F8BBD0&text_color=e6edf3" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-seven-ecru-80.vercel.app/api/top-langs/?username=Rawda-Hafez&layout=compact&hide_border=true&bg_color=ffffff&title_color=7C3AED&text_color=1f2328" />
-  <img height="175" alt="Top Languages" src="https://github-readme-stats-seven-ecru-80.vercel.app/api/top-langs/?username=Rawda-Hafez&layout=compact&hide_border=true&bg_color=0d1117&title_color=F8BBD0&text_color=e6edf3" />
-</picture>
+<img src="https://github-readme-stats-seven-ecru-80.vercel.app/api?username=Rawda-Hafez&show_icons=true&hide_border=true&bg_color=0d1117&title_color=F8BBD0&icon_color=B39DDB&text_color=e6edf3" height="175" alt="Rawda's GitHub Stats" />
+<img src="https://github-readme-stats-seven-ecru-80.vercel.app/api/top-langs/?username=Rawda-Hafez&layout=compact&hide_border=true&bg_color=0d1117&title_color=F8BBD0&text_color=e6edf3" height="175" alt="Top Languages" />
 
 <br/><br/>
 
-<!-- Adaptive Dark/Light Streak -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Rawda-Hafez&hide_border=true&background=0d1117&stroke=B39DDB&ring=F8BBD0&fire=F8BBD0&currStreakLabel=B39DDB&sideLabels=e6edf3&currStreakNum=ffffff&sideNums=ffffff&dates=9ca3af" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Rawda-Hafez&hide_border=true&background=ffffff&stroke=B39DDB&ring=7C3AED&fire=EC4899&currStreakLabel=7C3AED&sideLabels=1f2328&currStreakNum=1f2328&sideNums=1f2328&dates=6b7280" />
-  <img height="175" alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=Rawda-Hafez&hide_border=true&background=0d1117&stroke=B39DDB&ring=F8BBD0&fire=F8BBD0&currStreakLabel=B39DDB&sideLabels=e6edf3&currStreakNum=ffffff&sideNums=ffffff&dates=9ca3af" />
-</picture>
-
-<br/><br/>
-
-<!-- Adaptive Dark/Light Activity Graph -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Rawda-Hafez&bg_color=0d1117&color=F8BBD0&line=B39DDB&point=ffffff&area=true&hide_border=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Rawda-Hafez&bg_color=ffffff&color=7C3AED&line=B39DDB&point=7C3AED&area=true&hide_border=true" />
-  <img width="95%" alt="Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Rawda-Hafez&bg_color=0d1117&color=F8BBD0&line=B39DDB&point=ffffff&area=true&hide_border=true" />
-</picture>
+<img src="https://streak-stats.demolab.com/?user=Rawda-Hafez&hide_border=true&background=0d1117&stroke=B39DDB&ring=F8BBD0&fire=F8BBD0&currStreakLabel=B39DDB&sideLabels=e6edf3&currStreakNum=ffffff&sideNums=ffffff&dates=9ca3af" height="175" alt="GitHub Streak" />
 
 </div>
 
