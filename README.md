@@ -8,18 +8,18 @@
 
 <p>
   <a href="https://www.linkedin.com/in/rawda-hafez-08b962327">
-    <img src="https://img.shields.io/badge/LinkedIn-090910?style=for-the-badge&logo=linkedin&logoColor=C4B5FD" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-FAF8FF?style=for-the-badge&logo=linkedin&logoColor=6D28D9" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="mailto:rawdaaahafez@gmail.com">
-    <img src="https://img.shields.io/badge/Email-090910?style=for-the-badge&logo=gmail&logoColor=C4B5FD" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-FAF8FF?style=for-the-badge&logo=gmail&logoColor=6D28D9" alt="Email" />
   </a>
   &nbsp;
   <a href="https://github.com/Rawda-Hafez?tab=followers">
-    <img src="https://img.shields.io/github/followers/Rawda-Hafez?style=for-the-badge&label=Followers&labelColor=090910&color=171528&logo=github&logoColor=C4B5FD" alt="Followers" />
+    <img src="https://img.shields.io/github/followers/Rawda-Hafez?style=for-the-badge&label=Followers&labelColor=EDE9FE&color=FAF8FF&logo=github&logoColor=5B21B6" alt="Followers" />
   </a>
   &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=Rawda-Hafez&label=Views&color=171528&labelColor=090910&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Rawda-Hafez&label=Views&color=FAF8FF&labelColor=EDE9FE&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <p>
@@ -85,12 +85,12 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats-seven-ecru-80.vercel.app/api?username=Rawda-Hafez&show_icons=true&bg_color=090910&title_color=DDD6FE&icon_color=C4B5FD&text_color=CBD5E1&border_color=2A2444" height="170" alt="GitHub Stats" />
-<img src="https://github-readme-stats-seven-ecru-80.vercel.app/api/top-langs/?username=Rawda-Hafez&layout=compact&bg_color=090910&title_color=DDD6FE&text_color=CBD5E1&border_color=2A2444" height="170" alt="Top Languages" />
+<img src="https://github-readme-stats-seven-ecru-80.vercel.app/api?username=Rawda-Hafez&show_icons=true&bg_color=FAF8FF&title_color=5B21B6&icon_color=7C3AED&text_color=1E1B4B&border_color=C4B5FD" height="170" alt="GitHub Stats" />
+<img src="https://github-readme-stats-seven-ecru-80.vercel.app/api/top-langs/?username=Rawda-Hafez&layout=compact&bg_color=FAF8FF&title_color=5B21B6&text_color=1E1B4B&border_color=C4B5FD" height="170" alt="Top Languages" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=Rawda-Hafez&background=090910&border=2A2444&stroke=C4B5FD&ring=DDD6FE&fire=C4B5FD&currStreakLabel=DDD6FE&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8" height="170" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=Rawda-Hafez&background=FAF8FF&border=C4B5FD&stroke=C4B5FD&ring=7C3AED&fire=7C3AED&currStreakLabel=5B21B6&sideLabels=3B0764&currStreakNum=1E1B4B&sideNums=1E1B4B&dates=6D28D9" height="170" alt="GitHub Streak" />
 
 <br/><br/>
 
