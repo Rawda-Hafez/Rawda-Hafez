@@ -1,0 +1,35 @@
+<svg width="900" height="138" viewBox="0 0 900 138" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C4B5FD" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="numG" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+  <line x1="40" y1="12" x2="860" y2="12" stroke="url(#mLine)" stroke-width="1"/>
+  <line x1="40" y1="126" x2="860" y2="126" stroke="url(#mLine)" stroke-width="1"/>
+
+  <line x1="225" y1="32" x2="225" y2="106" stroke="#C4B5FD" stroke-opacity="0.25" stroke-width="1"/>
+  <line x1="450" y1="32" x2="450" y2="106" stroke="#C4B5FD" stroke-opacity="0.25" stroke-width="1"/>
+  <line x1="675" y1="32" x2="675" y2="106" stroke="#C4B5FD" stroke-opacity="0.25" stroke-width="1"/>
+
+  <text x="112" y="72" text-anchor="middle" class="serif" font-size="44" fill="url(#numG)">16</text>
+  <text x="112" y="98" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.6" fill="#C4B5FD">PUBLIC REPOS</text>
+
+  <text x="337" y="72" text-anchor="middle" class="serif" font-size="44" fill="url(#numG)">96+</text>
+  <text x="337" y="98" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.6" fill="#C4B5FD">ANNUAL COMMITS</text>
+
+  <text x="562" y="72" text-anchor="middle" class="serif" font-size="44" fill="url(#numG)">02</text>
+  <text x="562" y="98" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.6" fill="#C4B5FD">ELITE TRACKS</text>
+
+  <text x="787" y="72" text-anchor="middle" class="serif" font-size="44" fill="url(#numG)">2025</text>
+  <text x="787" y="98" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.6" fill="#C4B5FD">BUILDING SINCE</text>
+</svg>
