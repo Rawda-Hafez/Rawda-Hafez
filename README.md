@@ -5,14 +5,22 @@
 <img src="./scene-hero.svg" alt="Rawda Hafez — Celestial Botanical Atelier" width="100%" />
 
 <p>
-  <sub>
-    <a href="https://www.linkedin.com/in/rawda-hafez-08b962327"><b>LinkedIn</b></a>
-    &nbsp;&nbsp;✦&nbsp;&nbsp;
-    <a href="mailto:rawdaaahafez@gmail.com"><b>Email</b></a>
-    &nbsp;&nbsp;✦&nbsp;&nbsp;
-    <a href="https://github.com/Rawda-Hafez?tab=repositories"><b>Repositories</b></a>
-  </sub>
+  <a href="https://www.linkedin.com/in/rawda-hafez-08b962327">
+    <img src="./btn-linkedin.svg" alt="LinkedIn" height="38" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:rawdaaahafez@gmail.com">
+    <img src="./btn-email.svg" alt="Email" height="38" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/Rawda-Hafez?tab=repositories">
+    <img src="./btn-repos.svg" alt="Projects" height="38" />
+  </a>
 </p>
+
+<img src="./scene-now.svg" alt="Currently Building" width="100%" />
+
+<img src="./scene-metrics.svg" alt="Editorial Metrics" width="100%" />
 
 <img src="./scene-journey.svg" alt="The Journey — ECU, DEPI, NTI" width="100%" />
 
@@ -50,6 +58,6 @@
 
 <img src="./scene-footer.svg" alt="Rawda Hafez Signature" width="100%" />
 
-<a href="#top"><sub>↑</sub></a>
+<a href="#top"><sub>↑ Back to Top</sub></a>
 
 </div>
