@@ -56,8 +56,20 @@
   <img src="https://raw.githubusercontent.com/Rawda-Hafez/Rawda-Hafez/output/github-snake.svg" alt="GitHub Contribution Snake" width="100%" />
 </picture>
 
+<details>
+<summary><sub>✦ &nbsp; O P E N &nbsp; A T E L I E R &nbsp; N O T E S &nbsp; ✦</sub></summary>
+<br/>
+
+<sub>
+"Every clean backend architecture and neural model starts with curiosity, patience, and attention to detail."
+<br/>
+Always open to meaningful software engineering &amp; AI collaborations — let's build something unforgettable. 💜
+</sub>
+
+</details>
+
 <img src="./scene-footer.svg" alt="Rawda Hafez Signature" width="100%" />
 
-<a href="#top"><sub>↑ Back to Top</sub></a>
+<a href="#top"><sub>↑</sub></a>
 
 </div>
