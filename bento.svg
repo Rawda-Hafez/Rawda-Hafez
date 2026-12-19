@@ -1,62 +1,64 @@
-<svg width="900" height="285" viewBox="0 0 900 285" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="295" viewBox="0 0 900 295" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#11101D"/>
-      <stop offset="100%" stop-color="#0B0B14"/>
+    <linearGradient id="bBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8FF"/>
+      <stop offset="100%" stop-color="#F3EEFF"/>
     </linearGradient>
-    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C4B5FD"/>
-      <stop offset="100%" stop-color="#EDE9FE"/>
+    <linearGradient id="bDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2E1065"/>
+      <stop offset="100%" stop-color="#4C1D95"/>
     </linearGradient>
   </defs>
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-    @keyframes glow { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
-    .pulse { animation: glow 3s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 0.6; } 50% { opacity: 1; } }
+    .p { animation: pulse 2.8s ease-in-out infinite; }
   </style>
 
-  <!-- Left Tall Card: Profile Code Spec -->
-  <rect x="0.5" y="0.5" width="440" height="284" rx="16" fill="url(#cardBg)" stroke="#C4B5FD" stroke-opacity="0.22"/>
-  <circle cx="24" cy="24" r="4" fill="#C4B5FD" opacity="0.7"/>
-  <circle cx="38" cy="24" r="4" fill="#A78BFA" opacity="0.45"/>
-  <circle cx="52" cy="24" r="4" fill="#DDD6FE" opacity="0.25"/>
-  <text x="418" y="28" text-anchor="end" class="mono" font-size="11" fill="#94A3B8">01 / RawdaHafez.cs</text>
-  <line x1="20" y1="44" x2="420" y2="44" stroke="#C4B5FD" stroke-opacity="0.12"/>
+  <!-- Left Card: Luminous Frosted Code Spec -->
+  <rect x="0.75" y="0.75" width="440" height="293.5" rx="18" fill="url(#bBg)" stroke="#C4B5FD" stroke-width="1.2"/>
+  <circle cx="24" cy="25" r="4.5" fill="#A78BFA"/>
+  <circle cx="39" cy="25" r="4.5" fill="#C4B5FD"/>
+  <circle cx="54" cy="25" r="4.5" fill="#E9D5FF"/>
+  <text x="418" y="29" text-anchor="end" class="mono" font-size="11" fill="#6D28D9">01 / RawdaHafez.cs</text>
+  <line x1="20" y1="45" x2="420" y2="45" stroke="#DDD6FE" stroke-width="1"/>
 
-  <text x="24" y="74" class="mono" font-size="12.5" fill="#C4B5FD">public sealed class <tspan fill="#EDE9FE">RawdaHafez</tspan></text>
-  <text x="24" y="96" class="mono" font-size="12.5" fill="#94A3B8">{</text>
-  <text x="40" y="122" class="mono" font-size="12" fill="#94A3B8">Location   <tspan fill="#C4B5FD">=&gt;</tspan> <tspan fill="#E2E8F0">"Cairo, Egypt 🇪🇬";</tspan></text>
-  <text x="40" y="148" class="mono" font-size="12" fill="#94A3B8">Degree     <tspan fill="#C4B5FD">=&gt;</tspan> <tspan fill="#E2E8F0">"B.Sc. Computer Science @ ECU";</tspan></text>
-  <text x="40" y="174" class="mono" font-size="12" fill="#94A3B8">Backend    <tspan fill="#C4B5FD">=&gt;</tspan> <tspan fill="#E2E8F0">"C# · ASP.NET Core · EF Core";</tspan></text>
-  <text x="40" y="200" class="mono" font-size="12" fill="#94A3B8">Databases  <tspan fill="#C4B5FD">=&gt;</tspan> <tspan fill="#E2E8F0">"SQL Server (T-SQL) · PostgreSQL";</tspan></text>
-  <text x="40" y="226" class="mono" font-size="12" fill="#94A3B8">AI_Vision  <tspan fill="#C4B5FD">=&gt;</tspan> <tspan fill="#E2E8F0">"ResNet-50 · CNN · LSTM · OpenCV";</tspan></text>
-  <text x="24" y="252" class="mono" font-size="12.5" fill="#94A3B8">}</text>
+  <text x="24" y="76" class="mono" font-size="12.5" fill="#7C3AED">public sealed class <tspan fill="#3B0764" font-weight="700">RawdaHafez</tspan></text>
+  <text x="24" y="98" class="mono" font-size="12.5" fill="#6D28D9">{</text>
+  <text x="40" y="125" class="mono" font-size="12" fill="#6D28D9">Location   <tspan fill="#8B5CF6">=&gt;</tspan> <tspan fill="#1E1B4B">"Cairo, Egypt 🇪🇬";</tspan></text>
+  <text x="40" y="152" class="mono" font-size="12" fill="#6D28D9">Degree     <tspan fill="#8B5CF6">=&gt;</tspan> <tspan fill="#1E1B4B">"B.Sc. Computer Science @ ECU";</tspan></text>
+  <text x="40" y="179" class="mono" font-size="12" fill="#6D28D9">Backend    <tspan fill="#8B5CF6">=&gt;</tspan> <tspan fill="#1E1B4B">"C# · ASP.NET Core · EF Core";</tspan></text>
+  <text x="40" y="206" class="mono" font-size="12" fill="#6D28D9">Databases  <tspan fill="#8B5CF6">=&gt;</tspan> <tspan fill="#1E1B4B">"SQL Server (T-SQL) · PostgreSQL";</tspan></text>
+  <text x="40" y="233" class="mono" font-size="12" fill="#6D28D9">AI_Vision  <tspan fill="#8B5CF6">=&gt;</tspan> <tspan fill="#1E1B4B">"ResNet-50 · CNN · LSTM · OpenCV";</tspan></text>
+  <text x="24" y="260" class="mono" font-size="12.5" fill="#6D28D9">}</text>
 
-  <!-- Top-Right Card: Journey & Milestones -->
-  <rect x="458.5" y="0.5" width="441" height="178" rx="16" fill="url(#cardBg)" stroke="#C4B5FD" stroke-opacity="0.22"/>
-  <text x="480" y="28" class="mono" font-size="11" letter-spacing="1.5" fill="#C4B5FD">02 / EXPERIENCE &amp; TRAINING</text>
-  <line x1="480" y1="42" x2="878" y2="42" stroke="#C4B5FD" stroke-opacity="0.12"/>
+  <!-- Top-Right Card: Experience Timeline -->
+  <rect x="458.75" y="0.75" width="440.5" height="184" rx="18" fill="url(#bBg)" stroke="#C4B5FD" stroke-width="1.2"/>
+  <text x="480" y="29" class="mono" font-size="11" letter-spacing="1.5" fill="#6D28D9">02 / EXPERIENCE &amp; TRAINING</text>
+  <line x1="480" y1="43" x2="878" y2="43" stroke="#DDD6FE" stroke-width="1"/>
 
-  <!-- Vertical Timeline Line -->
-  <line x1="494" y1="68" x2="494" y2="152" stroke="#C4B5FD" stroke-opacity="0.28" stroke-width="1.2"/>
+  <line x1="494" y1="70" x2="494" y2="156" stroke="#C4B5FD" stroke-width="1.8"/>
 
-  <circle class="pulse" cx="494" cy="68" r="4" fill="#DDD6FE"/>
-  <text x="512" y="72" class="sans" font-size="13" font-weight="600" fill="#F8FAFC">DEPI — .NET Full Stack Trainee</text>
-  <text x="878" y="72" text-anchor="end" class="mono" font-size="10.5" fill="#C4B5FD">C# · API</text>
+  <circle class="p" cx="494" cy="70" r="5" fill="#7C3AED"/>
+  <text x="514" y="74" class="sans" font-size="13.5" font-weight="600" fill="#1E1B4B">DEPI — .NET Full Stack Trainee</text>
+  <rect x="808" y="59" width="70" height="20" rx="10" fill="#EDE9FE"/>
+  <text x="843" y="72.5" text-anchor="middle" class="mono" font-size="10" fill="#5B21B6">C# · API</text>
 
-  <circle class="pulse" cx="494" cy="110" r="4" fill="#C4B5FD"/>
-  <text x="512" y="114" class="sans" font-size="13" font-weight="600" fill="#F8FAFC">NTI — Artificial Intelligence Trainee</text>
-  <text x="878" y="114" text-anchor="end" class="mono" font-size="10.5" fill="#C4B5FD">DL · NLP</text>
+  <circle class="p" cx="494" cy="113" r="5" fill="#8B5CF6"/>
+  <text x="514" y="117" class="sans" font-size="13.5" font-weight="600" fill="#1E1B4B">NTI — Artificial Intelligence Trainee</text>
+  <rect x="808" y="102" width="70" height="20" rx="10" fill="#EDE9FE"/>
+  <text x="843" y="115.5" text-anchor="middle" class="mono" font-size="10" fill="#5B21B6">DL · NLP</text>
 
-  <circle class="pulse" cx="494" cy="152" r="4" fill="#A78BFA"/>
-  <text x="512" y="156" class="sans" font-size="13" font-weight="600" fill="#F8FAFC">ECU — B.Sc. Computer Science</text>
-  <text x="878" y="156" text-anchor="end" class="mono" font-size="10.5" fill="#C4B5FD">CS · SQL</text>
+  <circle class="p" cx="494" cy="156" r="5" fill="#A78BFA"/>
+  <text x="514" y="160" class="sans" font-size="13.5" font-weight="600" fill="#1E1B4B">ECU — B.Sc. Computer Science</text>
+  <rect x="808" y="145" width="70" height="20" rx="10" fill="#EDE9FE"/>
+  <text x="843" y="158.5" text-anchor="middle" class="mono" font-size="10" fill="#5B21B6">CS · SQL</text>
 
-  <!-- Bottom-Right Card: Philosophy -->
-  <rect x="458.5" y="194.5" width="441" height="90" rx="16" fill="url(#cardBg)" stroke="#C4B5FD" stroke-opacity="0.22"/>
-  <text x="480" y="220" class="mono" font-size="11" letter-spacing="1.5" fill="#C4B5FD">03 / PHILOSOPHY</text>
-  <text x="480" y="246" class="sans" font-size="13.5" fill="#E2E8F0">Turning complex data &amp; backend logic into</text>
-  <text x="480" y="266" class="sans" font-size="13.5" fill="#DDD6FE">calm, reliable, human-centered systems.</text>
-  <path class="pulse" d="M862 232 L864 238 L870 240 L864 242 L862 248 L860 242 L854 240 L860 238 Z" fill="#DDD6FE"/>
+  <!-- Bottom-Right Card: Rich Plum-Lavender Accent Card -->
+  <rect x="458.75" y="200.75" width="440.5" height="93.5" rx="18" fill="url(#bDark)" stroke="#A78BFA" stroke-width="1.2"/>
+  <text x="480" y="226" class="mono" font-size="11" letter-spacing="1.5" fill="#DDD6FE">03 / PHILOSOPHY</text>
+  <text x="480" y="252" class="sans" font-size="13.5" fill="#F5F3FF">Turning complex data &amp; backend logic into</text>
+  <text x="480" y="272" class="sans" font-size="13.5" font-weight="600" fill="#E9D5FF">calm, reliable, human-centered systems.</text>
+  <path class="p" d="M862 238 L864.5 245.5 L872 248 L864.5 250.5 L862 258 L859.5 250.5 L852 248 L859.5 245.5 Z" fill="#DDD6FE"/>
 </svg>

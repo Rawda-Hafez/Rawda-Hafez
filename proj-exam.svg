@@ -1,20 +1,24 @@
-<svg width="435" height="152" viewBox="0 0 435 152" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="435" height="154" viewBox="0 0 435 154" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <radialGradient id="g_05" cx="90%" cy="15%" r="60%">
-      <stop offset="0%" stop-color="#B39DDB" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#0B0B14" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="c_05" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8FF"/>
+      <stop offset="100%" stop-color="#F3EEFF"/>
+    </linearGradient>
+    <linearGradient id="bar_05" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
   </defs>
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
   </style>
-  <rect x="0.5" y="0.5" width="434" height="151" rx="16" fill="#0B0B14" stroke="#C4B5FD" stroke-opacity="0.24"/>
-  <rect x="0.5" y="0.5" width="434" height="151" rx="16" fill="url(#g_05)"/>
-  <text x="24" y="30" class="mono" font-size="11" letter-spacing="1.5" fill="#C4B5FD">05  ·  C# OOP BACKEND ARCHITECTURE</text>
-  <text x="411" y="30" text-anchor="end" class="mono" font-size="12" fill="#94A3B8">↗</text>
-  <text x="24" y="58" class="sans" font-size="19" font-weight="600" fill="#F8FAFC">Examination System</text>
-  <text x="24" y="80" class="sans" font-size="12.5" fill="#CBD5E1">Question banks, dynamic exam builder,</text>
-  <text x="24" y="98" class="sans" font-size="12.5" fill="#CBD5E1">and automated grading engine.</text>
-  <rect x="24" y="114" width="34.4" height="22" rx="11" fill="#171528" stroke="#C4B5FD" stroke-opacity="0.28"/><text x="41.2" y="128.5" text-anchor="middle" class="mono" font-size="10.5" fill="#DDD6FE">C#</text><rect x="66.4" y="114" width="48.8" height="22" rx="11" fill="#171528" stroke="#C4B5FD" stroke-opacity="0.28"/><text x="90.8" y="128.5" text-anchor="middle" class="mono" font-size="10.5" fill="#DDD6FE">.NET</text><rect x="123.2" y="114" width="41.6" height="22" rx="11" fill="#171528" stroke="#C4B5FD" stroke-opacity="0.28"/><text x="144.0" y="128.5" text-anchor="middle" class="mono" font-size="10.5" fill="#DDD6FE">OOP</text>
+  <rect x="0.75" y="0.75" width="433.5" height="152.5" rx="18" fill="url(#c_05)" stroke="#C4B5FD" stroke-width="1.2"/>
+  <rect x="24" y="1" width="90" height="3" rx="1.5" fill="url(#bar_05)"/>
+  <text x="24" y="29" class="mono" font-size="10.5" letter-spacing="1.4" fill="#6D28D9">05  ·  C# OOP ARCHITECTURE</text>
+  <circle cx="394" cy="48" r="18" fill="#EDE9FE" stroke="#C4B5FD"/><path d="M388 44 L384 48 L388 52 M400 44 L404 48 L400 52 M396 42 L392 54" stroke="#6D28D9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="24" y="57" class="sans" font-size="19" font-weight="700" fill="#1E1B4B">Examination System</text>
+  <text x="24" y="80" class="sans" font-size="12.5" fill="#4C1D95" opacity="0.85">Question banks, dynamic exam builder,</text>
+  <text x="24" y="98" class="sans" font-size="12.5" fill="#4C1D95" opacity="0.85">and automated grading engine.</text>
+  <rect x="24" y="114" width="36.4" height="23" rx="11.5" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1"/><text x="42.2" y="129" text-anchor="middle" class="mono" font-size="10.5" fill="#5B21B6">C#</text><rect x="68.4" y="114" width="50.8" height="23" rx="11.5" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1"/><text x="93.8" y="129" text-anchor="middle" class="mono" font-size="10.5" fill="#5B21B6">.NET</text><rect x="127.2" y="114" width="43.6" height="23" rx="11.5" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1"/><text x="149.0" y="129" text-anchor="middle" class="mono" font-size="10.5" fill="#5B21B6">OOP</text>
 </svg>

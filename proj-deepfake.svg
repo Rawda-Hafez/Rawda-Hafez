@@ -1,20 +1,24 @@
-<svg width="435" height="152" viewBox="0 0 435 152" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="435" height="154" viewBox="0 0 435 154" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <radialGradient id="g_01" cx="90%" cy="15%" r="60%">
-      <stop offset="0%" stop-color="#B39DDB" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#0B0B14" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="c_01" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8FF"/>
+      <stop offset="100%" stop-color="#F3EEFF"/>
+    </linearGradient>
+    <linearGradient id="bar_01" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
   </defs>
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
   </style>
-  <rect x="0.5" y="0.5" width="434" height="151" rx="16" fill="#0B0B14" stroke="#C4B5FD" stroke-opacity="0.24"/>
-  <rect x="0.5" y="0.5" width="434" height="151" rx="16" fill="url(#g_01)"/>
-  <text x="24" y="30" class="mono" font-size="11" letter-spacing="1.5" fill="#C4B5FD">01  ·  BIOMETRIC FORENSICS SYSTEM</text>
-  <text x="411" y="30" text-anchor="end" class="mono" font-size="12" fill="#94A3B8">↗</text>
-  <text x="24" y="58" class="sans" font-size="19" font-weight="600" fill="#F8FAFC">Deepfake Detection</text>
-  <text x="24" y="80" class="sans" font-size="12.5" fill="#CBD5E1">ResNet-50 &amp; CNN binary classifier with</text>
-  <text x="24" y="98" class="sans" font-size="12.5" fill="#CBD5E1">Streamlit dashboard &amp; Flask REST API.</text>
-  <rect x="24" y="114" width="63.2" height="22" rx="11" fill="#171528" stroke="#C4B5FD" stroke-opacity="0.28"/><text x="55.6" y="128.5" text-anchor="middle" class="mono" font-size="10.5" fill="#DDD6FE">Python</text><rect x="95.2" y="114" width="92.0" height="22" rx="11" fill="#171528" stroke="#C4B5FD" stroke-opacity="0.28"/><text x="141.2" y="128.5" text-anchor="middle" class="mono" font-size="10.5" fill="#DDD6FE">TensorFlow</text><rect x="195.2" y="114" width="56.0" height="22" rx="11" fill="#171528" stroke="#C4B5FD" stroke-opacity="0.28"/><text x="223.2" y="128.5" text-anchor="middle" class="mono" font-size="10.5" fill="#DDD6FE">Flask</text>
+  <rect x="0.75" y="0.75" width="433.5" height="152.5" rx="18" fill="url(#c_01)" stroke="#C4B5FD" stroke-width="1.2"/>
+  <rect x="24" y="1" width="90" height="3" rx="1.5" fill="url(#bar_01)"/>
+  <text x="24" y="29" class="mono" font-size="10.5" letter-spacing="1.4" fill="#6D28D9">01  ·  BIOMETRIC FORENSICS</text>
+  <circle cx="394" cy="48" r="18" fill="#EDE9FE" stroke="#C4B5FD"/><path d="M386 48 Q394 38 402 48 Q394 58 386 48 Z" stroke="#6D28D9" stroke-width="1.6" fill="none"/><circle cx="394" cy="48" r="3" fill="#7C3AED"/>
+  <text x="24" y="57" class="sans" font-size="19" font-weight="700" fill="#1E1B4B">Deepfake Detection</text>
+  <text x="24" y="80" class="sans" font-size="12.5" fill="#4C1D95" opacity="0.85">ResNet-50 &amp; CNN binary classifier with</text>
+  <text x="24" y="98" class="sans" font-size="12.5" fill="#4C1D95" opacity="0.85">Streamlit dashboard &amp; Flask REST API.</text>
+  <rect x="24" y="114" width="65.2" height="23" rx="11.5" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1"/><text x="56.6" y="129" text-anchor="middle" class="mono" font-size="10.5" fill="#5B21B6">Python</text><rect x="97.2" y="114" width="94.0" height="23" rx="11.5" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1"/><text x="144.2" y="129" text-anchor="middle" class="mono" font-size="10.5" fill="#5B21B6">TensorFlow</text><rect x="199.2" y="114" width="58.0" height="23" rx="11.5" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1"/><text x="228.2" y="129" text-anchor="middle" class="mono" font-size="10.5" fill="#5B21B6">Flask</text>
 </svg>

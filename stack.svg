@@ -1,40 +1,45 @@
-<svg width="900" height="195" viewBox="0 0 900 195" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="205" viewBox="0 0 900 205" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8FF"/>
+      <stop offset="100%" stop-color="#F3EEFF"/>
+    </linearGradient>
+  </defs>
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
   </style>
-  <rect x="0.5" y="0.5" width="899" height="194" rx="16" fill="#0B0B14" stroke="#C4B5FD" stroke-opacity="0.22"/>
+  <rect x="0.75" y="0.75" width="898.5" height="203.5" rx="18" fill="url(#sBg)" stroke="#C4B5FD" stroke-width="1.2"/>
 
-  <!-- Dividers -->
-  <line x1="225" y1="22" x2="225" y2="173" stroke="#C4B5FD" stroke-opacity="0.12"/>
-  <line x1="450" y1="22" x2="450" y2="173" stroke="#C4B5FD" stroke-opacity="0.12"/>
-  <line x1="675" y1="22" x2="675" y2="173" stroke="#C4B5FD" stroke-opacity="0.12"/>
+  <line x1="225" y1="24" x2="225" y2="181" stroke="#DDD6FE" stroke-width="1"/>
+  <line x1="450" y1="24" x2="450" y2="181" stroke="#DDD6FE" stroke-width="1"/>
+  <line x1="675" y1="24" x2="675" y2="181" stroke="#DDD6FE" stroke-width="1"/>
 
-  <!-- Col 1: Languages -->
-  <text x="28" y="36" class="mono" font-size="11" letter-spacing="1.5" fill="#C4B5FD">01 / LANGUAGES</text>
-  <circle cx="32" cy="66" r="2.5" fill="#DDD6FE"/><text x="44" y="70" class="sans" font-size="13.5" fill="#F8FAFC">C#  ·  Python</text>
-  <circle cx="32" cy="96" r="2.5" fill="#C4B5FD"/><text x="44" y="100" class="sans" font-size="13.5" fill="#CBD5E1">C++  ·  JavaScript</text>
-  <circle cx="32" cy="126" r="2.5" fill="#A78BFA"/><text x="44" y="130" class="sans" font-size="13.5" fill="#CBD5E1">HTML5  ·  CSS3</text>
-  <circle cx="32" cy="156" r="2.5" fill="#8B5CF6"/><text x="44" y="160" class="sans" font-size="13.5" fill="#94A3B8">T-SQL</text>
+  <!-- Col 1 -->
+  <text x="26" y="38" class="mono" font-size="11" letter-spacing="1.4" fill="#6D28D9">01 / LANGUAGES</text>
+  <circle cx="30" cy="68" r="3" fill="#7C3AED"/><text x="42" y="72" class="sans" font-size="13.5" font-weight="600" fill="#1E1B4B">C#  ·  Python</text>
+  <circle cx="30" cy="99" r="3" fill="#8B5CF6"/><text x="42" y="103" class="sans" font-size="13.5" fill="#3B0764">C++  ·  JavaScript</text>
+  <circle cx="30" cy="130" r="3" fill="#A78BFA"/><text x="42" y="134" class="sans" font-size="13.5" fill="#3B0764">HTML5  ·  CSS3</text>
+  <circle cx="30" cy="161" r="3" fill="#C4B5FD"/><text x="42" y="165" class="sans" font-size="13.5" fill="#4C1D95">T-SQL</text>
 
-  <!-- Col 2: Backend -->
-  <text x="253" y="36" class="mono" font-size="11" letter-spacing="1.5" fill="#C4B5FD">02 / BACKEND</text>
-  <circle cx="257" cy="66" r="2.5" fill="#DDD6FE"/><text x="269" y="70" class="sans" font-size="13.5" fill="#F8FAFC">.NET &amp; ASP.NET Core</text>
-  <circle cx="257" cy="96" r="2.5" fill="#C4B5FD"/><text x="269" y="100" class="sans" font-size="13.5" fill="#CBD5E1">Entity Framework Core</text>
-  <circle cx="257" cy="126" r="2.5" fill="#A78BFA"/><text x="269" y="130" class="sans" font-size="13.5" fill="#CBD5E1">LINQ  ·  REST APIs</text>
-  <circle cx="257" cy="156" r="2.5" fill="#8B5CF6"/><text x="269" y="160" class="sans" font-size="13.5" fill="#94A3B8">FastAPI  ·  Flask</text>
+  <!-- Col 2 -->
+  <text x="251" y="38" class="mono" font-size="11" letter-spacing="1.4" fill="#6D28D9">02 / BACKEND</text>
+  <circle cx="255" cy="68" r="3" fill="#7C3AED"/><text x="267" y="72" class="sans" font-size="13.5" font-weight="600" fill="#1E1B4B">.NET &amp; ASP.NET Core</text>
+  <circle cx="255" cy="99" r="3" fill="#8B5CF6"/><text x="267" y="103" class="sans" font-size="13.5" fill="#3B0764">Entity Framework Core</text>
+  <circle cx="255" cy="130" r="3" fill="#A78BFA"/><text x="267" y="134" class="sans" font-size="13.5" fill="#3B0764">LINQ  ·  REST APIs</text>
+  <circle cx="255" cy="161" r="3" fill="#C4B5FD"/><text x="267" y="165" class="sans" font-size="13.5" fill="#4C1D95">FastAPI  ·  Flask</text>
 
-  <!-- Col 3: AI & Vision -->
-  <text x="478" y="36" class="mono" font-size="11" letter-spacing="1.5" fill="#C4B5FD">03 / AI &amp; VISION</text>
-  <circle cx="482" cy="66" r="2.5" fill="#DDD6FE"/><text x="494" y="70" class="sans" font-size="13.5" fill="#F8FAFC">TensorFlow  ·  Keras</text>
-  <circle cx="482" cy="96" r="2.5" fill="#C4B5FD"/><text x="494" y="100" class="sans" font-size="13.5" fill="#CBD5E1">ResNet-50  ·  CNN</text>
-  <circle cx="482" cy="126" r="2.5" fill="#A78BFA"/><text x="494" y="130" class="sans" font-size="13.5" fill="#CBD5E1">LSTM NLP  ·  OpenCV</text>
-  <circle cx="482" cy="156" r="2.5" fill="#8B5CF6"/><text x="494" y="160" class="sans" font-size="13.5" fill="#94A3B8">scikit-learn · Streamlit</text>
+  <!-- Col 3 -->
+  <text x="476" y="38" class="mono" font-size="11" letter-spacing="1.4" fill="#6D28D9">03 / AI &amp; VISION</text>
+  <circle cx="480" cy="68" r="3" fill="#7C3AED"/><text x="492" y="72" class="sans" font-size="13.5" font-weight="600" fill="#1E1B4B">TensorFlow  ·  Keras</text>
+  <circle cx="480" cy="99" r="3" fill="#8B5CF6"/><text x="492" y="103" class="sans" font-size="13.5" fill="#3B0764">ResNet-50  ·  CNN</text>
+  <circle cx="480" cy="130" r="3" fill="#A78BFA"/><text x="492" y="134" class="sans" font-size="13.5" fill="#3B0764">LSTM NLP  ·  OpenCV</text>
+  <circle cx="480" cy="161" r="3" fill="#C4B5FD"/><text x="492" y="165" class="sans" font-size="13.5" fill="#4C1D95">scikit-learn · Streamlit</text>
 
-  <!-- Col 4: Data & Tools -->
-  <text x="703" y="36" class="mono" font-size="11" letter-spacing="1.5" fill="#C4B5FD">04 / DATA &amp; TOOLS</text>
-  <circle cx="707" cy="66" r="2.5" fill="#DDD6FE"/><text x="719" y="70" class="sans" font-size="13.5" fill="#F8FAFC">SQL Server</text>
-  <circle cx="707" cy="96" r="2.5" fill="#C4B5FD"/><text x="719" y="100" class="sans" font-size="13.5" fill="#CBD5E1">PostgreSQL</text>
-  <circle cx="707" cy="126" r="2.5" fill="#A78BFA"/><text x="719" y="130" class="sans" font-size="13.5" fill="#CBD5E1">Git  ·  GitHub</text>
-  <circle cx="707" cy="156" r="2.5" fill="#8B5CF6"/><text x="719" y="160" class="sans" font-size="13.5" fill="#94A3B8">Visual Studio · VS Code</text>
+  <!-- Col 4 -->
+  <text x="701" y="38" class="mono" font-size="11" letter-spacing="1.4" fill="#6D28D9">04 / DATA &amp; TOOLS</text>
+  <circle cx="705" cy="68" r="3" fill="#7C3AED"/><text x="717" y="72" class="sans" font-size="13.5" font-weight="600" fill="#1E1B4B">SQL Server</text>
+  <circle cx="705" cy="99" r="3" fill="#8B5CF6"/><text x="717" y="103" class="sans" font-size="13.5" fill="#3B0764">PostgreSQL</text>
+  <circle cx="705" cy="130" r="3" fill="#A78BFA"/><text x="717" y="134" class="sans" font-size="13.5" fill="#3B0764">Git  ·  GitHub</text>
+  <circle cx="705" cy="161" r="3" fill="#C4B5FD"/><text x="717" y="165" class="sans" font-size="13.5" fill="#4C1D95">Visual Studio · VS Code</text>
 </svg>
