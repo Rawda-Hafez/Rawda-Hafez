@@ -1,0 +1,13 @@
+<svg width="900" height="48" viewBox="0 0 900 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="phLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C4B5FD"/>
+      <stop offset="100%" stop-color="#FAF8FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+  <text x="12" y="30" class="mono" font-size="12" letter-spacing="2.2" fill="#C4B5FD">✦  02  /  SELECTED WORK  (CLICK ANY CARD TO OPEN REPO)</text>
+  <line x1="470" y1="26" x2="900" y2="26" stroke="url(#phLine)" stroke-width="1.2"/>
+</svg>

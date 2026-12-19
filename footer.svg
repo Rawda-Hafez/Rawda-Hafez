@@ -6,16 +6,20 @@
     </linearGradient>
     <linearGradient id="fLine" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.65"/>
       <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <style>
+    @keyframes fWave { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(-24px); } }
+    .fw    { animation: fWave 8s ease-in-out infinite; }
     .serif { font-family: Georgia, 'Times New Roman', serif; }
     .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
   </style>
   <rect x="0.75" y="0.75" width="898.5" height="113.5" rx="18" fill="url(#fBg)" stroke="#C4B5FD" stroke-width="1.2"/>
-  <path d="M0 26 Q 225 6 450 26 T 900 22" stroke="url(#fLine)" stroke-width="1.4" fill="none"/>
+  <g class="fw">
+    <path d="M-30 26 Q 210 6 460 26 T 940 22" stroke="url(#fLine)" stroke-width="1.5" fill="none"/>
+  </g>
   <text x="450" y="60" text-anchor="middle" class="serif" font-size="18.5" font-style="italic" fill="#3B0764">
     "Always learning, always building, always growing."
   </text>
