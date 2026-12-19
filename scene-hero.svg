@@ -1,0 +1,175 @@
+<svg width="900" height="460" viewBox="0 0 900 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDFBFF"/>
+      <stop offset="40%" stop-color="#F3ECFF"/>
+      <stop offset="78%" stop-color="#E5D7FF"/>
+      <stop offset="100%" stop-color="#D8C4FF"/>
+    </linearGradient>
+    <radialGradient id="sunAura" cx="50%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#DDD6FE" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0"/>
+      <animate attributeName="r" values="46%;52%;46%" dur="7s" repeatCount="indefinite"/>
+    </radialGradient>
+    <linearGradient id="beamL" x1="25%" y1="0%" x2="55%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beamR" x1="75%" y1="0%" x2="45%" y2="100%">
+      <stop offset="0%" stop-color="#F5D0FE" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <!-- 3D Glass Sphere Gradients -->
+    <radialGradient id="orb1" cx="32%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="35%" stop-color="#DDD6FE"/>
+      <stop offset="80%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#5B21B6"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="30%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="45%" stop-color="#F5D0FE"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </radialGradient>
+    <linearGradient id="hill1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="hill2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#6D28D9" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2E1065"/>
+      <stop offset="50%" stop-color="#5B21B6"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="shoot" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <clipPath id="portalClip">
+      <rect x="10" y="10" width="880" height="440" rx="220" ry="180"/>
+    </clipPath>
+    <path id="celestialArc" d="M 150 220 A 300 135 0 1 1 750 220 A 300 135 0 1 1 150 220"/>
+  </defs>
+
+  <style>
+    @keyframes swayL { 0%, 100% { transform: rotate(-2.5deg); } 50% { transform: rotate(2.5deg); } }
+    @keyframes swayR { 0%, 100% { transform: rotate(2.5deg); } 50% { transform: rotate(-2.5deg); } }
+    @keyframes floatOrb { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-10px); } }
+    @keyframes shootStar {
+      0%   { transform: translate(0px, 0px); opacity: 0; }
+      15%  { opacity: 1; }
+      45%  { transform: translate(220px, 85px); opacity: 0; }
+      100% { transform: translate(220px, 85px); opacity: 0; }
+    }
+    @keyframes twinkle { 0%, 100% { opacity: 0.3; transform: scale(0.8); } 50% { opacity: 1; transform: scale(1.25); } }
+    .swL  { transform-origin: 120px 440px; animation: swayL 6s ease-in-out infinite; }
+    .swR  { transform-origin: 780px 440px; animation: swayR 6.8s ease-in-out infinite; }
+    .f1   { animation: floatOrb 5.5s ease-in-out infinite; }
+    .f2   { animation: floatOrb 6.8s ease-in-out 1.2s infinite; }
+    .st1  { animation: shootStar 7s ease-in infinite; }
+    .tw1  { transform-origin: 210px 105px; animation: twinkle 3.2s ease-in-out infinite; }
+    .tw2  { transform-origin: 690px 115px; animation: twinkle 4.0s ease-in-out 1s infinite; }
+    .tw3  { transform-origin: 450px 62px;  animation: twinkle 3.6s ease-in-out 1.7s infinite; }
+    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .sans  { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <!-- Outer Portal Frame -->
+  <rect x="10" y="10" width="880" height="440" rx="220" ry="180" fill="url(#sky)"/>
+
+  <g clip-path="url(#portalClip)">
+    <!-- Volumetric Aura & Light Cones -->
+    <rect x="10" y="10" width="880" height="440" fill="url(#sunAura)"/>
+    <polygon points="180,0 330,0 560,460 300,460" fill="url(#beamL)"/>
+    <polygon points="620,0 740,0 540,460 360,460" fill="url(#beamR)"/>
+
+    <!-- Shooting Star -->
+    <g class="st1">
+      <line x1="160" y1="68" x2="235" y2="97" stroke="url(#shoot)" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="235" cy="97" r="2.5" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Celestial Orbit & Moving Pearl -->
+    <use href="#celestialArc" stroke="#7C3AED" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="4 6" fill="none"/>
+    <circle r="4.5" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.5">
+      <animateMotion dur="16s" repeatCount="indefinite">
+        <mpath href="#celestialArc"/>
+      </animateMotion>
+    </circle>
+
+    <!-- Rolling Dreamy Lavender Hills at Bottom -->
+    <path d="M0 370 Q 220 315 470 365 T 900 345 L 900 460 L 0 460 Z" fill="url(#hill1)"/>
+    <path d="M0 398 Q 270 355 540 398 T 900 385 L 900 460 L 0 460 Z" fill="url(#hill2)"/>
+
+    <!-- Floating 3D Glass Spheres -->
+    <g class="f1">
+      <circle cx="195" cy="245" r="22" fill="url(#orb1)" opacity="0.88"/>
+      <ellipse cx="188" cy="236" rx="6" ry="3.5" transform="rotate(-25 188 236)" fill="#FFFFFF" opacity="0.75"/>
+    </g>
+    <g class="f2">
+      <circle cx="715" cy="215" r="15" fill="url(#orb2)" opacity="0.85"/>
+      <ellipse cx="710" cy="209" rx="4" ry="2.2" transform="rotate(-25 710 209)" fill="#FFFFFF" opacity="0.8"/>
+    </g>
+    <g class="f1">
+      <circle cx="672" cy="300" r="9" fill="url(#orb1)" opacity="0.72"/>
+    </g>
+
+    <!-- Swaying Botanical Lavender Sprigs (Left) -->
+    <g class="swL">
+      <path d="M115 450 Q 125 360 148 285" stroke="#5B21B6" stroke-width="2" stroke-opacity="0.55" fill="none"/>
+      <ellipse cx="145" cy="285" rx="5" ry="9" transform="rotate(15 145 285)" fill="#7C3AED" opacity="0.85"/>
+      <ellipse cx="136" cy="303" rx="5" ry="8" transform="rotate(-28 136 303)" fill="#8B5CF6" opacity="0.8"/>
+      <ellipse cx="149" cy="310" rx="5" ry="8" transform="rotate(32 149 310)" fill="#A78BFA" opacity="0.8"/>
+      <ellipse cx="131" cy="325" rx="5" ry="8" transform="rotate(-25 131 325)" fill="#7C3AED" opacity="0.75"/>
+      <ellipse cx="144" cy="332" rx="5" ry="8" transform="rotate(30 144 332)" fill="#C084FC" opacity="0.75"/>
+      <path d="M85 450 Q 92 385 104 335" stroke="#6D28D9" stroke-width="1.6" stroke-opacity="0.45" fill="none"/>
+      <ellipse cx="104" cy="335" rx="4" ry="7" fill="#8B5CF6" opacity="0.7"/>
+      <ellipse cx="97" cy="350" rx="4" ry="7" transform="rotate(-25 97 350)" fill="#A78BFA" opacity="0.7"/>
+    </g>
+
+    <!-- Swaying Botanical Lavender Sprigs (Right) -->
+    <g class="swR">
+      <path d="M785 450 Q 775 360 752 288" stroke="#5B21B6" stroke-width="2" stroke-opacity="0.55" fill="none"/>
+      <ellipse cx="755" cy="288" rx="5" ry="9" transform="rotate(-15 755 288)" fill="#7C3AED" opacity="0.85"/>
+      <ellipse cx="764" cy="306" rx="5" ry="8" transform="rotate(28 764 306)" fill="#8B5CF6" opacity="0.8"/>
+      <ellipse cx="751" cy="313" rx="5" ry="8" transform="rotate(-32 751 313)" fill="#A78BFA" opacity="0.8"/>
+      <ellipse cx="769" cy="328" rx="5" ry="8" transform="rotate(25 769 328)" fill="#7C3AED" opacity="0.75"/>
+      <ellipse cx="756" cy="335" rx="5" ry="8" transform="rotate(-30 756 335)" fill="#C084FC" opacity="0.75"/>
+    </g>
+
+    <!-- Twinkling Stars -->
+    <path class="tw1" d="M210 95 L212.5 102.5 L220 105 L212.5 107.5 L210 115 L207.5 107.5 L200 105 L207.5 102.5 Z" fill="#7C3AED"/>
+    <path class="tw2" d="M690 105 L692.5 112.5 L700 115 L692.5 117.5 L690 125 L687.5 117.5 L680 115 L687.5 112.5 Z" fill="#A855F7"/>
+    <path class="tw3" d="M450 52 L452 59 L459 61 L452 63 L450 70 L448 63 L441 61 L448 59 Z" fill="#6D28D9"/>
+
+    <!-- Editorial Typography Centerpiece -->
+    <text x="450" y="114" text-anchor="middle" class="mono" font-size="11.5" letter-spacing="4.2" fill="#5B21B6">
+      CAIRO  ·  .NET BACKEND  ·  AI &amp; VISION
+    </text>
+    <text x="450" y="192" text-anchor="middle" class="serif" font-size="70" letter-spacing="2.5" fill="url(#nameGrad)">
+      Rawda Hafez
+    </text>
+    <line x1="345" y1="216" x2="555" y2="216" stroke="#7C3AED" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="450" y="246" text-anchor="middle" class="sans" font-size="15.5" font-weight="500" fill="#3B0764">
+      Designing calm, resilient backend systems &amp; intelligent vision models.
+    </text>
+
+    <!-- Floating Glass Status Pill -->
+    <rect x="275" y="274" width="350" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.78" stroke="#C4B5FD" stroke-width="1.2"/>
+    <circle cx="298" cy="291" r="4" fill="#7C3AED">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="458" y="295.5" text-anchor="middle" class="mono" font-size="11" letter-spacing="1.2" fill="#3B0764">
+      ECU CS  ·  DEPI .NET  ·  NTI AI
+    </text>
+  </g>
+
+  <!-- Delicate Inner & Outer Arch Borders -->
+  <rect x="10" y="10" width="880" height="440" rx="220" ry="180" stroke="#C4B5FD" stroke-width="1.8"/>
+  <rect x="18" y="18" width="864" height="424" rx="212" ry="172" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1"/>
+</svg>

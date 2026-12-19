@@ -1,0 +1,56 @@
+<svg width="900" height="260" viewBox="0 0 900 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="riverGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DDD6FE" stop-opacity="0.1"/>
+      <stop offset="25%" stop-color="#8B5CF6" stop-opacity="0.7"/>
+      <stop offset="75%" stop-color="#A855F7" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#DDD6FE" stop-opacity="0.1"/>
+    </linearGradient>
+    <radialGradient id="nodeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0"/>
+    </radialGradient>
+    <path id="riverPath" d="M 30 145 C 190 70, 310 210, 450 135 C 590 60, 710 200, 870 125"/>
+  </defs>
+  <style>
+    @keyframes pulse { 0%, 100% { r: 8; } 50% { r: 10.5; } }
+    .nd { animation: pulse 2.8s ease-in-out infinite; }
+    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .sans  { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <text x="450" y="34" text-anchor="middle" class="mono" font-size="11.5" letter-spacing="3" fill="#C4B5FD">
+    ✦  THE JOURNEY  ✦
+  </text>
+
+  <!-- Flowing River & Traveling Light Bead -->
+  <use href="#riverPath" stroke="url(#riverGrad)" stroke-width="2.5" fill="none"/>
+  <use href="#riverPath" stroke="#EDE9FE" stroke-opacity="0.35" stroke-width="7" fill="none"/>
+  <circle r="4.5" fill="#FFFFFF">
+    <animateMotion dur="7s" repeatCount="indefinite">
+      <mpath href="#riverPath"/>
+    </animateMotion>
+  </circle>
+
+  <!-- Milestone 1: ECU -->
+  <circle cx="185" cy="118" r="34" fill="url(#nodeGlow)"/>
+  <circle class="nd" cx="185" cy="118" r="9" fill="#FAF8FF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <text x="185" y="156" text-anchor="middle" class="serif" font-size="18" fill="#F5F3FF">Computer Science</text>
+  <text x="185" y="178" text-anchor="middle" class="mono" font-size="11" fill="#C4B5FD">EGYPTIAN CHINESE UNIVERSITY</text>
+  <text x="185" y="196" text-anchor="middle" class="sans" font-size="12" fill="#CBD5E1">Algorithms · OOP · Databases</text>
+
+  <!-- Milestone 2: DEPI -->
+  <circle cx="450" cy="135" r="38" fill="url(#nodeGlow)"/>
+  <circle class="nd" cx="450" cy="135" r="10" fill="#FAF8FF" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="450" y="84" text-anchor="middle" class="serif" font-size="19" fill="#F5F3FF">.NET Full Stack</text>
+  <text x="450" y="104" text-anchor="middle" class="mono" font-size="11" fill="#C4B5FD">DEPI INITIATIVE</text>
+  <text x="450" y="176" text-anchor="middle" class="sans" font-size="12" fill="#CBD5E1">C# · ASP.NET Core · EF Core · SQL</text>
+
+  <!-- Milestone 3: NTI -->
+  <circle cx="715" cy="150" r="34" fill="url(#nodeGlow)"/>
+  <circle class="nd" cx="715" cy="150" r="9" fill="#FAF8FF" stroke="#A855F7" stroke-width="2.5"/>
+  <text x="715" y="190" text-anchor="middle" class="serif" font-size="18" fill="#F5F3FF">Artificial Intelligence</text>
+  <text x="715" y="212" text-anchor="middle" class="mono" font-size="11" fill="#C4B5FD">NTI SCHOLARSHIP</text>
+  <text x="715" y="230" text-anchor="middle" class="sans" font-size="12" fill="#CBD5E1">Deep Learning · Vision · NLP</text>
+</svg>
