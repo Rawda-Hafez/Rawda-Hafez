@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-lavender-3d.svg",
+  "backgroundColor": "#FAF8FF",
+  "foregroundColor": "#2E1065",
+  "strongColor": "#7C3AED",
+  "weakColor": "#6D28D9",
+  "radarColor": "#A78BFA",
+  "growingAnimation": true,
+  "contribColors": [
+    "#EDE9FE",
+    "#DDD6FE",
+    "#C4B5FD",
+    "#A78BFA",
+    "#7C3AED"
+  ]
+}
