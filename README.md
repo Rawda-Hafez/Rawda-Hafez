@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:B39DDB,100:F8BBD0&height=230&section=header&text=Rawda%20Hafez&fontSize=56&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20.NET%20Backend%20%26%20AI%20Developer&descAlignY=58&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B39DDB,100:F8BBD0&height=220&section=header&text=Rawda%20Hafez&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20.NET%20Backend%20%7C%20AI%20Developer&descAlignY=58&descSize=17" width="100%" />
 
 <h1>Hi there 👋 I'm Rawda Hafez</h1>
 
@@ -201,7 +201,7 @@ public sealed class RawdaHafez
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:B39DDB,100:7C3AED&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,100:B39DDB&height=120&section=footer" width="100%" />
 
 ### 💜 Always Learning. Always Building. Always Growing.
 
