@@ -1,0 +1,20 @@
+<svg width="435" height="152" viewBox="0 0 435 152" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="g_03" cx="90%" cy="15%" r="60%">
+      <stop offset="0%" stop-color="#B39DDB" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B0B14" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+  <rect x="0.5" y="0.5" width="434" height="151" rx="16" fill="#0B0B14" stroke="#C4B5FD" stroke-opacity="0.24"/>
+  <rect x="0.5" y="0.5" width="434" height="151" rx="16" fill="url(#g_03)"/>
+  <text x="24" y="30" class="mono" font-size="11" letter-spacing="1.5" fill="#C4B5FD">03  ·  REAL-TIME ASL TRANSLATOR</text>
+  <text x="411" y="30" text-anchor="end" class="mono" font-size="12" fill="#94A3B8">↗</text>
+  <text x="24" y="58" class="sans" font-size="19" font-weight="600" fill="#F8FAFC">Sign Language AI</text>
+  <text x="24" y="80" class="sans" font-size="12.5" fill="#CBD5E1">Assistive computer vision translating</text>
+  <text x="24" y="98" class="sans" font-size="12.5" fill="#CBD5E1">American Sign Language into text.</text>
+  <rect x="24" y="114" width="63.2" height="22" rx="11" fill="#171528" stroke="#C4B5FD" stroke-opacity="0.28"/><text x="55.6" y="128.5" text-anchor="middle" class="mono" font-size="10.5" fill="#DDD6FE">OpenCV</text><rect x="95.2" y="114" width="113.6" height="22" rx="11" fill="#171528" stroke="#C4B5FD" stroke-opacity="0.28"/><text x="152.0" y="128.5" text-anchor="middle" class="mono" font-size="10.5" fill="#DDD6FE">Deep Learning</text><rect x="216.8" y="114" width="34.4" height="22" rx="11" fill="#171528" stroke="#C4B5FD" stroke-opacity="0.28"/><text x="234.0" y="128.5" text-anchor="middle" class="mono" font-size="10.5" fill="#DDD6FE">AI</text>
+</svg>
