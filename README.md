@@ -61,11 +61,9 @@
 
 <br/><br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rawda-Hafez/Rawda-Hafez/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rawda-Hafez/Rawda-Hafez/output/github-snake.svg" />
-  <img src="https://raw.githubusercontent.com/Rawda-Hafez/Rawda-Hafez/output/github-snake.svg" alt="GitHub Contribution Snake" width="100%" />
-</picture>
+<p><sub>✦ &nbsp; 3 D &nbsp; C O N T R I B U T I O N &nbsp; S K Y L I N E &nbsp; ✦</sub></p>
+
+<img src="./profile-3d-contrib/profile-lavender-3d.svg" alt="Rawda's 3D Contribution Skyline" width="100%" />
 
 <details>
 <summary><sub>✦ &nbsp; O P E N &nbsp; A T E L I E R &nbsp; N O T E S &nbsp; ✦</sub></summary>
