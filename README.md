@@ -50,6 +50,17 @@
 
 <br/><br/>
 
+<p><sub>✦ &nbsp; G I T H U B &nbsp; A C T I V I T Y &nbsp; ✦</sub></p>
+
+<img src="https://github-readme-stats-seven-ecru-80.vercel.app/api?username=Rawda-Hafez&show_icons=true&bg_color=FDFBFF&title_color=5B21B6&icon_color=7C3AED&text_color=2E1065&ring_color=7C3AED&border_color=C4B5FD&border_radius=18" height="170" alt="GitHub Stats" />
+<img src="https://github-readme-stats-seven-ecru-80.vercel.app/api/top-langs/?username=Rawda-Hafez&layout=compact&bg_color=FDFBFF&title_color=5B21B6&text_color=2E1065&border_color=C4B5FD&border_radius=18" height="170" alt="Top Languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=Rawda-Hafez&background=FDFBFF&border=C4B5FD&border_radius=18&stroke=DDD6FE&ring=7C3AED&fire=8B5CF6&currStreakLabel=5B21B6&sideLabels=4C1D95&currStreakNum=2E1065&sideNums=2E1065&dates=6D28D9" height="170" alt="GitHub Streak" />
+
+<br/><br/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rawda-Hafez/Rawda-Hafez/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rawda-Hafez/Rawda-Hafez/output/github-snake.svg" />
