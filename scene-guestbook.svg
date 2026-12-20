@@ -1,72 +1,8 @@
-<svg width="900" height="138" viewBox="0 0 900 138" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="gbBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FDFBFF"/>
-      <stop offset="55%" stop-color="#F5EFFF"/>
-      <stop offset="100%" stop-color="#EAE0FF"/>
-    </linearGradient>
-    <linearGradient id="gbBtn" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#7C3AED"/>
-      <stop offset="100%" stop-color="#A855F7"/>
-    </linearGradient>
-    <radialGradient id="bfGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <style>
-    @keyframes flap { 0%, 100% { transform: scaleX(1); } 50% { transform: scaleX(0.32); } }
-    @keyframes bob  { 0%, 100% { transform: translateY(0px) rotate(-6deg); } 50% { transform: translateY(-6px) rotate(4deg); } }
-    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-    @keyframes cycle1 { 0%, 30% { opacity: 1; } 34%, 100% { opacity: 0; } }
-    @keyframes cycle2 { 0%, 33% { opacity: 0; } 37%, 63% { opacity: 1; } 67%, 100% { opacity: 0; } }
-    @keyframes cycle3 { 0%, 66% { opacity: 0; } 70%, 96% { opacity: 1; } 100% { opacity: 0; } }
-    .wings { animation: flap 0.45s ease-in-out infinite; }
-    .mascot { transform-origin: 836px 28px; animation: bob 4.2s ease-in-out infinite; }
-    .cur { animation: blink 1s step-end infinite; }
-    .p1 { animation: cycle1 9s ease-in-out infinite; }
-    .p2 { animation: cycle2 9s ease-in-out infinite; }
-    .p3 { animation: cycle3 9s ease-in-out infinite; }
-    .serif { font-family: Georgia, 'Times New Roman', serif; }
-    .sans  { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
-    .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-  </style>
-
-  <!-- Main Glass Prompt Card -->
-  <rect x="10" y="18" width="880" height="106" rx="30" fill="url(#gbBg)" stroke="#C4B5FD" stroke-width="1.5"/>
-  <rect x="17" y="25" width="866" height="92" rx="24" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1"/>
-
-  <!-- Left Label -->
-  <text x="48" y="54" class="mono" font-size="10.5" letter-spacing="2.2" fill="#6D28D9">✦  LEAVE A MARK  ·  GUESTBOOK</text>
-
-  <!-- Inner Input Bar -->
-  <rect x="44" y="66" width="664" height="40" rx="20" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="1.2"/>
-  <text x="64" y="90" class="sans" font-size="13.5" fill="#5B21B6" opacity="0.85">
-    <tspan class="p1">Say hi from anywhere in the world...</tspan>
-  </text>
-  <text x="64" y="90" class="sans" font-size="13.5" fill="#5B21B6" opacity="0.85">
-    <tspan class="p2">Recommend a song, book, or AI paper...</tspan>
-  </text>
-  <text x="64" y="90" class="sans" font-size="13.5" fill="#5B21B6" opacity="0.85">
-    <tspan class="p3">Drop a cool .NET or project idea...</tspan>
-  </text>
-  <rect class="cur" x="342" y="78" width="2" height="16" rx="1" fill="#7C3AED"/>
-
-  <!-- Right CTA Button -->
-  <rect x="722" y="66" width="136" height="40" rx="20" fill="url(#gbBtn)"/>
-  <text x="790" y="90.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#FFFFFF">SIGN WALL ↗</text>
-
-  <!-- Signature Lavender Butterfly Mascot hovering on top-right corner -->
-  <g class="mascot">
-    <circle cx="836" cy="28" r="22" fill="url(#bfGlow)"/>
-    <g transform="translate(836,28)">
-      <g class="wings">
-        <ellipse cx="-8" cy="-5" rx="9" ry="6" transform="rotate(-28 -8 -5)" fill="#8B5CF6" opacity="0.92"/>
-        <ellipse cx="8" cy="-5" rx="9" ry="6" transform="rotate(28 8 -5)" fill="#A855F7" opacity="0.92"/>
-        <ellipse cx="-6" cy="4" rx="6" ry="4.5" transform="rotate(20 -6 4)" fill="#DDD6FE" opacity="0.9"/>
-        <ellipse cx="6" cy="4" rx="6" ry="4.5" transform="rotate(-20 6 4)" fill="#DDD6FE" opacity="0.9"/>
-      </g>
-      <ellipse cx="0" cy="0" rx="1.6" ry="6.5" fill="#3B0764"/>
-    </g>
-  </g>
+<svg width="900" height="106" viewBox="0 0 900 106" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; } .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }</style>
+  <rect x="8" y="0" width="884" height="106" fill="#F8F4FF"/><line x1="8" y1="0" x2="8" y2="106" stroke="#C4B5FD" stroke-opacity="0.9" stroke-width="1.4"/><line x1="892" y1="0" x2="892" y2="106" stroke="#C4B5FD" stroke-opacity="0.9" stroke-width="1.4"/>
+  <rect x="48" y="24" width="654" height="44" rx="22" fill="#FFFFFF" stroke="#C4B5FD" stroke-opacity="0.85"/>
+  <text x="72" y="51" class="sans" font-size="13.5" fill="#6D28D9">Say hi from anywhere, recommend a song, or drop a project idea...</text>
+  <rect x="716" y="24" width="136" height="44" rx="22" fill="#7C3AED"/>
+  <text x="784" y="50.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#FFFFFF">SIGN WALL ↗</text>
 </svg>

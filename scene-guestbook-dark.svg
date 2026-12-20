@@ -1,10 +1,8 @@
-<svg width="900" height="138" viewBox="0 0 900 138" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs><linearGradient id="gbb" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#151126"/><stop offset="100%" stop-color="#221A3D"/></linearGradient></defs>
+<svg width="900" height="106" viewBox="0 0 900 106" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; } .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }</style>
-  <rect x="10" y="18" width="880" height="106" rx="30" fill="url(#gbb)" stroke="#A78BFA" stroke-width="1.5"/>
-  <text x="48" y="54" class="mono" font-size="10.5" letter-spacing="2.2" fill="#C4B5FD">✦  LEAVE A MARK  ·  GUESTBOOK</text>
-  <rect x="44" y="66" width="664" height="40" rx="20" fill="#1E1736" stroke="#A78BFA" stroke-opacity="0.5"/>
-  <text x="64" y="90" class="sans" font-size="13.5" fill="#EDE9FE">Say hi, recommend a song, or drop an idea...</text>
-  <rect x="722" y="66" width="136" height="40" rx="20" fill="#7C3AED"/>
-  <text x="790" y="90.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#FFFFFF">SIGN WALL ↗</text>
+  <rect x="8" y="0" width="884" height="106" fill="#151126"/><line x1="8" y1="0" x2="8" y2="106" stroke="#7C3AED" stroke-opacity="0.45" stroke-width="1.4"/><line x1="892" y1="0" x2="892" y2="106" stroke="#7C3AED" stroke-opacity="0.45" stroke-width="1.4"/>
+  <rect x="48" y="24" width="654" height="44" rx="22" fill="#1E1738" stroke="#8B5CF6" stroke-opacity="0.42"/>
+  <text x="72" y="51" class="sans" font-size="13.5" fill="#C4B5FD">Say hi from anywhere, recommend a song, or drop a project idea...</text>
+  <rect x="716" y="24" width="136" height="44" rx="22" fill="#7C3AED"/>
+  <text x="784" y="50.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#FFFFFF">SIGN WALL ↗</text>
 </svg>
