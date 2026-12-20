@@ -1,0 +1,25 @@
+<svg width="480" height="310" viewBox="0 0 480 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="sg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FDFBFF"/><stop offset="100%" stop-color="#F1E9FF"/></linearGradient></defs>
+  <style>.serif { font-family: Georgia, 'Times New Roman', serif; } .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }</style>
+  <rect x="10" y="10" width="460" height="290" rx="24" fill="url(#sg)" stroke="#C4B5FD" stroke-width="1.4"/>
+  <text x="32" y="40" class="mono" font-size="10.5" letter-spacing="1.8" fill="#6D28D9">CRYSTAL SIGNAL  ·  LIVE TELEMETRY</text>
+
+  <rect x="32" y="56" width="200" height="70" rx="14" fill="#FFFFFF" fill-opacity="0.88" stroke="#C4B5FD" stroke-opacity="0.4"/>
+  <text x="132" y="92" text-anchor="middle" class="serif" font-size="28" fill="#2E1065">96+</text>
+  <text x="132" y="112" text-anchor="middle" class="mono" font-size="9.5" fill="#6D28D9">CONTRIBUTIONS</text>
+
+  <rect x="248" y="56" width="200" height="70" rx="14" fill="#FFFFFF" fill-opacity="0.88" stroke="#C4B5FD" stroke-opacity="0.4"/>
+  <text x="348" y="92" text-anchor="middle" class="serif" font-size="28" fill="#2E1065">16</text>
+  <text x="348" y="112" text-anchor="middle" class="mono" font-size="9.5" fill="#6D28D9">PUBLIC REPOS</text>
+
+  <rect x="32" y="138" width="200" height="70" rx="14" fill="#FFFFFF" fill-opacity="0.88" stroke="#C4B5FD" stroke-opacity="0.4"/>
+  <text x="132" y="174" text-anchor="middle" class="serif" font-size="28" fill="#2E1065">3d</text>
+  <text x="132" y="194" text-anchor="middle" class="mono" font-size="9.5" fill="#6D28D9">BEST STREAK</text>
+
+  <rect x="248" y="138" width="200" height="70" rx="14" fill="#FFFFFF" fill-opacity="0.88" stroke="#C4B5FD" stroke-opacity="0.4"/>
+  <text x="348" y="174" text-anchor="middle" class="serif" font-size="28" fill="#2E1065">0</text>
+  <text x="348" y="194" text-anchor="middle" class="mono" font-size="9.5" fill="#6D28D9">STARS EARNED</text>
+
+  <rect x="32.0" y="224" width="172.7" height="10" rx="5" fill="#7C3AED"/><rect x="206.7" y="224" width="106.2" height="10" rx="5" fill="#8B5CF6"/><rect x="314.9" y="224" width="72.9" height="10" rx="5" fill="#A855F7"/><rect x="389.8" y="224" width="56.2" height="10" rx="5" fill="#C4B5FD"/>
+  <circle cx="39" cy="254" r="4.5" fill="#7C3AED"/><text x="49" y="258" class="mono" font-size="11.5" fill="#4C1D95">Python 42%</text><circle cx="254" cy="254" r="4.5" fill="#8B5CF6"/><text x="264" y="258" class="mono" font-size="11.5" fill="#4C1D95">C# 26%</text><circle cx="39" cy="278" r="4.5" fill="#A855F7"/><text x="49" y="282" class="mono" font-size="11.5" fill="#4C1D95">Jupyter 18%</text><circle cx="254" cy="278" r="4.5" fill="#C4B5FD"/><text x="264" y="282" class="mono" font-size="11.5" fill="#4C1D95">HTML/CSS 14%</text>
+</svg>
