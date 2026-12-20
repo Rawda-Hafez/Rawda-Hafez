@@ -1,0 +1,46 @@
+<svg width="480" height="430" viewBox="0 0 480 430" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="msky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDFBFF"/>
+      <stop offset="100%" stop-color="#E4D4FF"/>
+    </linearGradient>
+    <linearGradient id="fl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="fr" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.4"/>
+    </linearGradient>
+    <path id="mIn" d="M 30 120 L 200 112"/>
+    <path id="mOut1" d="M 272 95 C 330 65, 395 65, 450 85"/>
+    <path id="mOut2" d="M 275 112 C 340 112, 395 120, 450 115"/>
+    <path id="mOut3" d="M 270 128 C 330 158, 395 162, 450 142"/>
+  </defs>
+  <style>
+    @keyframes fp { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+    .p { animation: fp 5.5s ease-in-out infinite; }
+    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .sans  { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+  <rect x="8" y="8" width="464" height="414" rx="110" ry="90" fill="url(#msky)" stroke="#C4B5FD" stroke-width="1.6"/>
+  <use href="#mIn" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <use href="#mOut1" stroke="#8B5CF6" stroke-width="2.5" fill="none"/>
+  <use href="#mOut2" stroke="#A78BFA" stroke-width="2.5" fill="none"/>
+  <use href="#mOut3" stroke="#C084FC" stroke-width="2.5" fill="none"/>
+  <circle r="3.5" fill="#FFFFFF"><animateMotion dur="2s" repeatCount="indefinite"><mpath href="#mIn"/></animateMotion></circle>
+  <circle r="3.5" fill="#8B5CF6"><animateMotion dur="3s" repeatCount="indefinite"><mpath href="#mOut1"/></animateMotion></circle>
+  <circle r="3.5" fill="#C084FC"><animateMotion dur="3.3s" repeatCount="indefinite"><mpath href="#mOut3"/></animateMotion></circle>
+  <g class="p">
+    <polygon points="240,56 198,118 240,134" fill="url(#fl)" stroke="#FFFFFF" stroke-width="1.2"/>
+    <polygon points="240,56 282,118 240,134" fill="url(#fr)" stroke="#FFFFFF" stroke-width="1.2"/>
+    <polygon points="198,118 240,134 282,118 240,164" fill="#C4B5FD" fill-opacity="0.55" stroke="#C4B5FD"/>
+  </g>
+  <rect x="44" y="184" width="392" height="148" rx="26" fill="#FFFFFF" fill-opacity="0.82" stroke="#DDD6FE"/>
+  <text x="240" y="216" text-anchor="middle" class="mono" font-size="11" letter-spacing="2.2" fill="#6D28D9">ECU · CAIRO · .NET &amp; AI</text>
+  <text x="240" y="268" text-anchor="middle" class="serif" font-size="48" fill="#3B0764">Rawda Hafez</text>
+  <text x="240" y="302" text-anchor="middle" class="sans" font-size="14" font-weight="500" fill="#4C1D95">Software Engineer · Database · AI</text>
+  <rect x="90" y="352" width="300" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.9" stroke="#DDD6FE"/>
+  <text x="240" y="373.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#5B21B6">DEPI .NET · NTI AI · OPEN TO WORK</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg width="148" height="38" viewBox="0 0 148 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }</style>
+  <rect x="0.75" y="0.75" width="146.5" height="36.5" rx="18.25" fill="#18132B" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1.2"/>
+  <path d="M18 13 H22 L24 15 H30 C31 15 31.5 15.6 31.5 16.5 V23.5 C31.5 24.4 31 25 30 25 H18 C17 25 16.5 24.4 16.5 23.5 V14.5 C16.5 13.6 17 13 18 13 Z" stroke="#C4B5FD" stroke-width="1.5" fill="none"/>
+  <text x="86" y="23" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.8" fill="#EDE9FE">Projects ↗</text>
+</svg>

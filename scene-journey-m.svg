@@ -1,0 +1,19 @@
+<svg width="480" height="310" viewBox="0 0 480 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs><path id="vrp" d="M 62 72 L 62 258"/></defs>
+  <style>.serif { font-family: Georgia, 'Times New Roman', serif; } .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; } .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }</style>
+  <text x="240" y="30" text-anchor="middle" class="mono" font-size="12" letter-spacing="3" fill="#6D28D9">✦  THE JOURNEY  ✦</text>
+  <use href="#vrp" stroke="#A78BFA" stroke-opacity="0.5" stroke-width="2.5"/>
+  <circle r="4" fill="#7C3AED"><animateMotion dur="5s" repeatCount="indefinite"><mpath href="#vrp"/></animateMotion></circle>
+  <circle cx="62" cy="82" r="9" fill="#FAF8FF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <text x="92" y="80" class="serif" font-size="20" fill="#2E1065">Computer Science</text>
+  <text x="92" y="100" class="mono" font-size="11.5" fill="#6D28D9">EGYPTIAN CHINESE UNIVERSITY</text>
+  <text x="92" y="118" class="sans" font-size="13" fill="#4C1D95">Algorithms · OOP · Databases</text>
+  <circle cx="62" cy="166" r="10" fill="#FAF8FF" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="92" y="164" class="serif" font-size="20" fill="#2E1065">.NET Full Stack</text>
+  <text x="92" y="184" class="mono" font-size="11.5" fill="#6D28D9">DEPI INITIATIVE</text>
+  <text x="92" y="202" class="sans" font-size="13" fill="#4C1D95">C# · ASP.NET Core · EF Core · SQL</text>
+  <circle cx="62" cy="250" r="9" fill="#FAF8FF" stroke="#A855F7" stroke-width="2.5"/>
+  <text x="92" y="248" class="serif" font-size="20" fill="#2E1065">Artificial Intelligence</text>
+  <text x="92" y="268" class="mono" font-size="11.5" fill="#6D28D9">NTI SCHOLARSHIP</text>
+  <text x="92" y="286" class="sans" font-size="13" fill="#4C1D95">Deep Learning · Vision · NLP</text>
+</svg>
