@@ -1,0 +1,85 @@
+name: Guestbook Bot
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  sign:
+    if: contains(github.event.issue.labels.*.name, 'guestbook') || startsWith(github.event.issue.title, 'guestbook:')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Append note to README
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+        run: |
+          python3 - <<'EOF'
+          import os, re, html, datetime
+
+          body = os.environ.get("ISSUE_BODY", "")
+          author = os.environ.get("ISSUE_AUTHOR", "visitor")
+
+          # Extract the message after "### Your note" if issue form format is used
+          parts = re.split(r"###\s*Your note\s*", body, maxsplit=1)
+          msg = parts[1].strip() if len(parts) > 1 else body.strip()
+          msg = " ".join(msg.split())[:140]
+          msg = html.escape(msg)
+          if not msg:
+              raise SystemExit(0)
+
+          today = datetime.date.today().strftime("%Y-%m-%d")
+          entry = f"- <sub><b>@{author}</b> · {today}:</sub> {msg}"
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              content = f.read()
+
+          start = "<!--GUESTBOOK:START-->"
+          end = "<!--GUESTBOOK:END-->"
+          if start not in content or end not in content:
+              raise SystemExit(0)
+
+          before, rest = content.split(start, 1)
+          middle, after = rest.split(end, 1)
+
+          lines = [ln for ln in middle.splitlines() if ln.strip() and "The wall is blank" not in ln]
+          lines.insert(0, entry)
+          lines = lines[:12]
+
+          new_content = f"{before}{start}\n" + "\n".join(lines) + f"\n{end}{after}"
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(new_content)
+          EOF
+
+      - name: Commit & Push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          if ! git diff --quiet README.md; then
+            git add README.md
+            git commit -m "chore(guestbook): add note from @${{ github.event.issue.user.login }}"
+            git push
+          fi
+
+      - name: Thank & close issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: "💜 Thank you for leaving a mark on Rawda's profile! Your note has been added to the guestbook wall."
+            });
+            await github.rest.issues.update({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              state: "closed"
+            });
