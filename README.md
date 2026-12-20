@@ -91,7 +91,7 @@ Always open to meaningful software engineering &amp; AI collaborations — let's
 
 <br/>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=lavender" alt="Daily Dev Quote" width="82%" />
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&quoteColor=2E1065&authorColor=6D28D9&symbolColor=C4B5FD&border=true" alt="Daily Dev Quote" width="82%" />
 
 <br/><br/>
 
