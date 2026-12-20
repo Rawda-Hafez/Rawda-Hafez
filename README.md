@@ -77,6 +77,18 @@
 
 <img src="./profile-3d-contrib/profile-lavender-3d.svg" alt="Rawda's 3D Contribution Skyline" width="100%" />
 
+<br/><br/>
+
+<a href="https://github.com/Rawda-Hafez/Rawda-Hafez/issues/new?template=guestbook.yml" title="Sign Rawda's Guestbook">
+  <img src="./scene-guestbook.svg" alt="Leave a mark — Sign Guestbook" width="100%" />
+</a>
+
+<!--GUESTBOOK:START-->
+<sub><i>The wall is blank. Yours can be the first mark. 💜</i></sub>
+<!--GUESTBOOK:END-->
+
+<br/>
+
 <details>
 <summary><sub>✦ &nbsp; O P E N &nbsp; A T E L I E R &nbsp; N O T E S &nbsp; ✦</sub></summary>
 <br/>
