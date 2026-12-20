@@ -1,0 +1,16 @@
+<svg width="900" height="44" viewBox="0 0 900 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cl_ch-04" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }</style>
+  <line x1="20" y1="22" x2="310" y2="22" stroke="url(#cl_ch-04)" stroke-width="1.2"/>
+  <line x1="590" y1="22" x2="880" y2="22" stroke="url(#cl_ch-04)" stroke-width="1.2"/>
+  <rect x="320" y="7" width="260" height="30" rx="15" fill="#1D1635" stroke="#A78BFA" stroke-opacity="0.65" stroke-width="1.1"/>
+  <text x="450" y="26" text-anchor="middle" class="mono" font-size="11" letter-spacing="2" fill="#EDE9FE">
+    <tspan fill="#C4B5FD" font-weight="700">CH. 04</tspan>  ·  ATELIER SETUP
+  </text>
+</svg>
