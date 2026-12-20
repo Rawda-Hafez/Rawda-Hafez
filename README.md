@@ -60,7 +60,10 @@
 
 <br/>
 
-<p><sub>✦ &nbsp; S E L E C T E D &nbsp; W O R K &nbsp; ✦</sub></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./ch-01-dark.svg" />
+  <img src="./ch-01.svg" alt="CH. 01 — Selected Work" width="100%" />
+</picture>
 
 <a href="https://github.com/Rawda-Hafez/Deepfake-Detection">
   <picture>
@@ -97,27 +100,24 @@
 
 <br/><br/>
 
-<p><sub>✦ &nbsp; G I T H U B &nbsp; A C T I V I T Y &nbsp; ✦</sub></p>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-seven-ecru-80.vercel.app/api?username=Rawda-Hafez&show_icons=true&bg_color=151126&title_color=EDE9FE&icon_color=C4B5FD&text_color=DDD6FE&ring_color=A78BFA&border_color=6D28D9&border_radius=18" />
-  <img src="https://github-readme-stats-seven-ecru-80.vercel.app/api?username=Rawda-Hafez&show_icons=true&bg_color=FDFBFF&title_color=5B21B6&icon_color=7C3AED&text_color=2E1065&ring_color=7C3AED&border_color=C4B5FD&border_radius=18" height="170" alt="GitHub Stats" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-seven-ecru-80.vercel.app/api/top-langs/?username=Rawda-Hafez&layout=compact&bg_color=151126&title_color=EDE9FE&text_color=DDD6FE&border_color=6D28D9&border_radius=18" />
-  <img src="https://github-readme-stats-seven-ecru-80.vercel.app/api/top-langs/?username=Rawda-Hafez&layout=compact&bg_color=FDFBFF&title_color=5B21B6&text_color=2E1065&border_color=C4B5FD&border_radius=18" height="170" alt="Top Languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="./ch-02-dark.svg" />
+  <img src="./ch-02.svg" alt="CH. 02 — Crystal Signal" width="100%" />
 </picture>
 
-<br/>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Rawda-Hafez&background=151126&border=6D28D9&border_radius=18&stroke=3B0764&ring=A78BFA&fire=C4B5FD&currStreakLabel=EDE9FE&sideLabels=C4B5FD&currStreakNum=FFFFFF&sideNums=EDE9FE&dates=A78BFA" />
-  <img src="https://streak-stats.demolab.com/?user=Rawda-Hafez&background=FDFBFF&border=C4B5FD&border_radius=18&stroke=DDD6FE&ring=7C3AED&fire=8B5CF6&currStreakLabel=5B21B6&sideLabels=4C1D95&currStreakNum=2E1065&sideNums=2E1065&dates=6D28D9" height="170" alt="GitHub Streak" />
+  <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="./scene-signal-m-dark.svg" />
+  <source media="(max-width: 760px)" srcset="./scene-signal-m.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./scene-signal-dark.svg" />
+  <img src="./scene-signal.svg" alt="Crystal Signal Meter" width="100%" />
 </picture>
 
 <br/><br/>
 
-<p><sub>✦ &nbsp; C O D I N G &nbsp; H A B I T S &nbsp; ✦</sub></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./ch-03-dark.svg" />
+  <img src="./ch-03.svg" alt="CH. 03 — Coding Rhythm" width="100%" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="./scene-habits-m-dark.svg" />
@@ -128,7 +128,24 @@
 
 <br/><br/>
 
-<p><sub>✦ &nbsp; M I L E S T O N E S &nbsp; &amp; &nbsp; T R O P H I E S &nbsp; ✦</sub></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./ch-04-dark.svg" />
+  <img src="./ch-04.svg" alt="CH. 04 — Atelier Setup" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="./scene-setup-m-dark.svg" />
+  <source media="(max-width: 760px)" srcset="./scene-setup-m.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./scene-setup-dark.svg" />
+  <img src="./scene-setup.svg" alt="Atelier Environment & Daily Driver" width="100%" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./ch-05-dark.svg" />
+  <img src="./ch-05.svg" alt="CH. 05 — Milestones & Skyline" width="100%" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="./scene-trophies-m-dark.svg" />
@@ -137,13 +154,16 @@
   <img src="./scene-trophies.svg" alt="Pearl-Lavender Milestones & Trophies" width="100%" />
 </picture>
 
-<br/><br/>
-
-<p><sub>✦ &nbsp; 3 D &nbsp; C O N T R I B U T I O N &nbsp; S K Y L I N E &nbsp; ✦</sub></p>
+<br/>
 
 <img src="./profile-3d-contrib/profile-lavender-3d.svg" alt="Rawda's 3D Contribution Skyline" width="100%" />
 
 <br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./ch-06-dark.svg" />
+  <img src="./ch-06.svg" alt="CH. 06 — Guestbook" width="100%" />
+</picture>
 
 <a href="https://github.com/Rawda-Hafez/Rawda-Hafez/issues/new?template=guestbook.yml" title="Sign Rawda's Guestbook">
   <picture>
