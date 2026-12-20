@@ -2,7 +2,7 @@
   <style>.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }</style>
   <rect x="8" y="0" width="884" height="46" fill="#F8F4FF"/><line x1="8" y1="0" x2="8" y2="46" stroke="#C4B5FD" stroke-opacity="0.9" stroke-width="1.4"/><line x1="892" y1="0" x2="892" y2="46" stroke="#C4B5FD" stroke-opacity="0.9" stroke-width="1.4"/><line x1="8" y1="0.5" x2="892" y2="0.5" stroke="#DDD6FE" stroke-width="1"/>
   <text x="48" y="29" class="mono" font-size="10.5" letter-spacing="2" fill="#6D28D9">
-    <tspan fill="#7C3AED" font-weight="700">07</tspan>  ·  MILESTONES &amp; 3D SKYLINE
+    <tspan fill="#7C3AED" font-weight="700">06</tspan>  ·  MILESTONES &amp; 3D SKYLINE
   </text>
   <circle cx="850" cy="24" r="3" fill="#7C3AED" opacity="0.6"/>
 </svg>
