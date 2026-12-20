@@ -61,6 +61,18 @@
 
 <br/><br/>
 
+<p><sub>✦ &nbsp; C O D I N G &nbsp; H A B I T S &nbsp; ✦</sub></p>
+
+<img src="./scene-habits.svg" alt="Coding Habits — Evening Owl & Peak Day Saturday" width="100%" />
+
+<br/><br/>
+
+<p><sub>✦ &nbsp; M I L E S T O N E S &nbsp; &amp; &nbsp; T R O P H I E S &nbsp; ✦</sub></p>
+
+<img src="./scene-trophies.svg" alt="Pearl-Lavender Milestones & Trophies" width="100%" />
+
+<br/><br/>
+
 <p><sub>✦ &nbsp; 3 D &nbsp; C O N T R I B U T I O N &nbsp; S K Y L I N E &nbsp; ✦</sub></p>
 
 <img src="./profile-3d-contrib/profile-lavender-3d.svg" alt="Rawda's 3D Contribution Skyline" width="100%" />
@@ -76,6 +88,12 @@ Always open to meaningful software engineering &amp; AI collaborations — let's
 </sub>
 
 </details>
+
+<br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=lavender" alt="Daily Dev Quote" width="82%" />
+
+<br/><br/>
 
 <img src="./scene-footer.svg" alt="Rawda Hafez Signature" width="100%" />
 
