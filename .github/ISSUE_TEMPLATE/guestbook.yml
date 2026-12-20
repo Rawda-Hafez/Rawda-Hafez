@@ -1,0 +1,17 @@
+name: "✦ Sign Guestbook"
+description: "Leave a short note, song recommendation, or project idea on Rawda's profile!"
+title: "guestbook: "
+labels: ["guestbook"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        💜 Welcome! Leave one short line below and a bot will automatically add it to Rawda's GitHub profile wall within a minute.
+  - type: textarea
+    id: message
+    attributes:
+      label: Your note
+      description: Keep it kind and short (max 140 characters).
+      placeholder: "Hi from Cairo! Love the lavender aesthetic 💜"
+    validations:
+      required: true
