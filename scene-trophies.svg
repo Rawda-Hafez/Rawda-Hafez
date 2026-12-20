@@ -1,0 +1,73 @@
+<svg width="900" height="172" viewBox="0 0 900 172" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDFBFF"/>
+      <stop offset="100%" stop-color="#EFE7FF"/>
+    </linearGradient>
+    <radialGradient id="tOrb" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#C4B5FD"/>
+      <stop offset="55%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#4C1D95"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+  
+    <g>
+      <rect x="28" y="18" width="148" height="138" rx="22" fill="url(#tCard)" stroke="#C4B5FD" stroke-width="1.2"/>
+      <circle cx="102" cy="64" r="26" fill="url(#tOrb)">
+        <animate attributeName="r" values="25;27;25" dur="4s" begin="0.0s" repeatCount="indefinite"/>
+      </circle>
+      <g transform="translate(102,64)">
+        <path d="M-8 -5 H-2 L0 -3 H8 V6 H-8 Z" stroke="#FFFFFF" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+      </g>
+      <text x="102" y="114" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#2E1065">16 · REPOS</text>
+      <text x="102" y="135" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.2" fill="#6D28D9">BUILDER</text>
+    </g>
+    <g>
+      <rect x="202" y="18" width="148" height="138" rx="22" fill="url(#tCard)" stroke="#C4B5FD" stroke-width="1.2"/>
+      <circle cx="276" cy="64" r="26" fill="url(#tOrb)">
+        <animate attributeName="r" values="25;27;25" dur="4s" begin="0.4s" repeatCount="indefinite"/>
+      </circle>
+      <g transform="translate(276,64)">
+        <path d="M0 -8 C4 -4 6 0 4 5 C2 8 -2 8 -4 5 C-6 0 -3 -4 0 -8 Z" stroke="#FFFFFF" stroke-width="1.6" fill="#FFFFFF" fill-opacity="0.28"/>
+      </g>
+      <text x="276" y="114" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#2E1065">96+ · COMMITS</text>
+      <text x="276" y="135" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.2" fill="#6D28D9">CONSISTENT</text>
+    </g>
+    <g>
+      <rect x="376" y="18" width="148" height="138" rx="22" fill="url(#tCard)" stroke="#C4B5FD" stroke-width="1.2"/>
+      <circle cx="450" cy="64" r="26" fill="url(#tOrb)">
+        <animate attributeName="r" values="25;27;25" dur="4s" begin="0.8s" repeatCount="indefinite"/>
+      </circle>
+      <g transform="translate(450,64)">
+        <path d="M-6 -4 L-10 0 L-6 4 M6 -4 L10 0 L6 4 M2 -6 L-2 6" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </g>
+      <text x="450" y="114" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#2E1065">DEPI · .NET</text>
+      <text x="450" y="135" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.2" fill="#6D28D9">FULL STACK</text>
+    </g>
+    <g>
+      <rect x="550" y="18" width="148" height="138" rx="22" fill="url(#tCard)" stroke="#C4B5FD" stroke-width="1.2"/>
+      <circle cx="624" cy="64" r="26" fill="url(#tOrb)">
+        <animate attributeName="r" values="25;27;25" dur="4s" begin="1.2000000000000002s" repeatCount="indefinite"/>
+      </circle>
+      <g transform="translate(624,64)">
+        <circle cx="0" cy="0" r="6" stroke="#FFFFFF" stroke-width="1.6" fill="none"/><circle cx="0" cy="0" r="2.2" fill="#FFFFFF"/>
+      </g>
+      <text x="624" y="114" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#2E1065">NTI · AI TRACK</text>
+      <text x="624" y="135" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.2" fill="#6D28D9">DEEP LEARNING</text>
+    </g>
+    <g>
+      <rect x="724" y="18" width="148" height="138" rx="22" fill="url(#tCard)" stroke="#C4B5FD" stroke-width="1.2"/>
+      <circle cx="798" cy="64" r="26" fill="url(#tOrb)">
+        <animate attributeName="r" values="25;27;25" dur="4s" begin="1.6s" repeatCount="indefinite"/>
+      </circle>
+      <g transform="translate(798,64)">
+        <path d="M-10 -2 L0 -7 L10 -2 L0 3 Z M-6 1 V6 C-6 6 -3 8 0 8 C3 8 6 6 6 6 V1" stroke="#FFFFFF" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+      </g>
+      <text x="798" y="114" text-anchor="middle" class="serif" font-size="16" font-weight="700" fill="#2E1065">ECU · B.SC. CS</text>
+      <text x="798" y="135" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.2" fill="#6D28D9">SCHOLAR</text>
+    </g>
+</svg>
